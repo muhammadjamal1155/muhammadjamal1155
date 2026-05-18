@@ -17,14 +17,7 @@
 
 </div>
 
----
 
-<!-- SYSTEM DIVIDER -->
-```
-╔══════════════════════════════════════════════════════════════════╗
-║          [ OPERATOR PROFILE :: SYSTEM INITIALIZED ]             ║
-╚══════════════════════════════════════════════════════════════════╝
-```
 
 ## 🧑‍💻 ABOUT // IDENTITY MODULE
 
@@ -85,11 +78,7 @@ Status      : Actively seeking Data Analyst / Junior Data Science roles
 
 ## 🗂️ PROJECTS // DEPLOYED SYSTEMS
 
-```
-╔══════════════════════════════════════════════════════════════════╗
-║                  [ PROJECT REGISTRY :: ACTIVE ]                 ║
-╚══════════════════════════════════════════════════════════════════╝
-```
+
 
 ### 🔬 DATA SCIENCE & MACHINE LEARNING
 
